@@ -54,33 +54,24 @@ h2 {
 .kissa-alue {
   position: relative;
   display: inline-block;
-  margin-top: 2rem;
+  width: min(300px, 80vw);
+  margin-top: 3rem;
 }
 .kissa {
   display: block;
-  max-width: 300px;
+  width: 100%;
   height: auto;
 }
 .puhekupla {
   position: absolute;
-  top: -1rem;
+  top: -2rem;
   left: 50%;
   transform: translateX(-50%);
   margin: 0;
-  padding: 0.5rem 1rem;
+  padding: 0.4rem 0.8rem;
   background: #333;
   color: white;
   border-radius: 1rem;
   text-align: center;
-  white-space: nowrap;
-}
-.puhekupla::after {
-  content: "";
-  position: absolute;
-  bottom: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  border: 10px solid transparent;
-  border-top-color: #333;
-  border-bottom: 0;
+  font-size: clamp(0.8rem, 4vw, 1.2rem);
 }
