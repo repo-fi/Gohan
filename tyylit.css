@@ -80,3 +80,21 @@ h2 {
   text-align: center;
   font-size: clamp(0.8rem, 4vw, 1.2rem);
 }
+
+.lahja-alue {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+.lahja {
+  width: min(120px, 40vw);
+  height: auto;
+  cursor: pointer;
+}
+.yllatys {
+  font-size: 1.5rem;
+}
+.kanji {
+  display: block;
+  font-size: clamp(4rem, 20vw, 8rem);
+  line-height: 1;
+}
