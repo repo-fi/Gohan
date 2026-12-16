@@ -29,10 +29,11 @@
           alt="Hietakissa."
         />
       </div>
-      <div class="lahja-alue">
+      <div class="lahja-alue" id="lahja-alue">
         <img class="lahja" id="lahja" src="lahjapieni.png" alt="Lahjapaketti" />
         <p class="yllatys" id="yllatys" hidden>
-          Se on<span class="kanji" lang="ja">&#26085;</span>
+          <span class="se-on">Se on</span
+          ><span class="kanji" lang="ja">&#26085;</span>
         </p>
       </div>
     </div>
@@ -46,10 +47,12 @@
         naytetaanAuringot = !naytetaanAuringot;
         kupla.innerHTML = naytetaanAuringot ? auringot : "18";
       });
+      const lahjaAlue = document.getElementById("lahja-alue");
       const lahja = document.getElementById("lahja");
       const yllatys = document.getElementById("yllatys");
 
-      lahja.addEventListener("click", () => {
+      lahjaAlue.addEventListener("click", () => {
+        lahja.hidden = !lahja.hidden;
         yllatys.hidden = !yllatys.hidden;
       });
     </script>
