@@ -18,12 +18,28 @@
       </label>
       <p class="gohan">&#9788;ごはん&#9788;</p>
       <div class="kissa-alue">
-        <p class="puhekupla">
+        <p class="puhekupla" id="kupla">
           &#9788;&#9788;&#9788;&#9788;&#9788;&#9788;&#9788;&#9788;&#9788;<br />
           &#9788;&#9788;&#9788;&#9788;&#9788;&#9788;&#9788;&#9788;&#9788;
         </p>
-        <img class="kissa" src="hietakissapieni.png" alt="Hietakissa." />
+        <img
+          class="kissa"
+          id="kissa"
+          src="hietakissapieni.png"
+          alt="Hietakissa."
+        />
       </div>
     </div>
+    <script>
+      const kissa = document.getElementById("kissa");
+      const kupla = document.getElementById("kupla");
+      const auringot = kupla.innerHTML;
+      let naytetaanAuringot = true;
+
+      kissa.addEventListener("click", () => {
+        naytetaanAuringot = !naytetaanAuringot;
+        kupla.innerHTML = naytetaanAuringot ? auringot : "18";
+      });
+    </script>
   </body>
 </html>

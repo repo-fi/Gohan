@@ -62,6 +62,11 @@ h2 {
   width: 100%;
   height: auto;
 }
+
+.kissa {
+  cursor: pointer;
+}
+
 .puhekupla {
   position: absolute;
   top: -2rem;
