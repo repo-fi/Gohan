@@ -94,10 +94,10 @@ h2 {
 }
 .se-on {
   display: block;
-  font-size: 1rem;
+  font-size: 1em;
 }
 .kanji {
   display: block;
-  font-size: clamp(4rem, 20vw, 8rem);
+  font-size: clamp(4em);
   line-height: 1;
 }
