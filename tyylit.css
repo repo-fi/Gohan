@@ -81,23 +81,19 @@ h2 {
   font-size: clamp(0.8rem, 4vw, 1.2rem);
 }
 .lahja-alue {
-  text-align: center;
-  margin-top: 1.5rem;
+  display: block;
+  margin: 8rem auto 2rem;
   cursor: pointer;
 }
-.lahja {
-  width: min(60px, 20vw);
-  height: auto;
+.lahja-alue .puhekupla {
+  top: auto;
+  bottom: 100%;
 }
-.yllatys {
-  margin: 0;
-}
-.se-on {
-  display: block;
-  font-size: 1em;
+.puhekupla[hidden] {
+  display: none;
 }
 .kanji {
   display: block;
-  font-size: clamp(4em);
-  line-height: 1;
+  font-size: 3em;
+  line-height: 1.1;
 }
