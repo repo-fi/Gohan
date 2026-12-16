@@ -82,12 +82,12 @@ h2 {
 }
 .lahja-alue {
   display: block;
-  margin: 8rem auto 2rem;
+  margin: 3rem auto 2rem;
   cursor: pointer;
 }
 .lahja-alue .puhekupla {
   top: auto;
-  bottom: 100%;
+  bottom: calc(100% - 2rem);
 }
 .puhekupla[hidden] {
   display: none;
